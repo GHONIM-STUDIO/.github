@@ -3,10 +3,6 @@
 
 <div align="center">
 
-# GHONIM S
-
-### ENGINEERING THE DIGITAL FUTURE
-
 **Software Engineering · Digital Products · Technology Solutions**
 
 ![Software Engineering](https://img.shields.io/badge/SOFTWARE-ENGINEERING-D4AF37?style=for-the-badge&labelColor=111111)
