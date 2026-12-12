@@ -1,7 +1,9 @@
-![Ghonim Studio](../banner.png)
+
+![Ghonim S](../banner.png)
+
 <div align="center">
 
-# GHONIM STUDIO
+# GHONIM S
 
 ### ENGINEERING THE DIGITAL FUTURE
 
@@ -16,7 +18,7 @@
 
 ## About Us
 
-Ghonim Studio is a software development studio focused on building modern, secure, and scalable digital solutions.
+Ghonim S is a software development studio focused on building modern, secure, and scalable digital solutions.
 
 We transform ideas into reliable digital products through thoughtful design, clean architecture, and modern engineering practices.
 
@@ -55,6 +57,6 @@ We transform ideas into reliable digital products through thoughtful design, cle
 
 **BUILD WITH PURPOSE. ENGINEER WITH PRECISION.**
 
-© 2026 Ghonim Studio
+© 2026 Ghonim S
 
 </div>
